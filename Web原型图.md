@@ -3,13 +3,13 @@
 ![首页](http://ww2.sinaimg.cn/large/74311666jw1eyleei523sj20qo0rsn10.jpg)
 ---
 ###2. 聊天
-![话题](http://ww1.sinaimg.cn/large/74311666jw1eylef2eyntj20qo0rsjv9.jpg)
+![聊天](http://ww1.sinaimg.cn/large/74311666jw1eylef2eyntj20qo0rsjv9.jpg)
 ---
 ###2.1 聊天---帖子详情
-![话题---帖子详情](http://ww3.sinaimg.cn/large/74311666jw1eylefl74vaj20qo0rsgp3.jpg)
+![聊天---帖子详情](http://ww3.sinaimg.cn/large/74311666jw1eylefl74vaj20qo0rsgp3.jpg)
 ---
-###2.2 话题---发起帖子
-![话题---发起帖子](http://ww4.sinaimg.cn/large/74311666jw1eylefz328nj20qo0rsdhh.jpg)
+###2.2 聊天---发起帖子
+![聊天---发起帖子](http://ww4.sinaimg.cn/large/74311666jw1eylefz328nj20qo0rsdhh.jpg)
 ---
 ###3. 登录
 ![登录](http://ww3.sinaimg.cn/large/74311666jw1eyleggtf8nj20qo0rsdhc.jpg)
